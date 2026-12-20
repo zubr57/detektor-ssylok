@@ -98,5 +98,10 @@
     "text": "/cyfbrokk1/ru/signin/",
     "type": "path",
     "category": "фишинг"
+  },
+  {
+    "text": "/x1/okay.php",
+    "type": "path",
+    "category": "переход"
   }
 ]
