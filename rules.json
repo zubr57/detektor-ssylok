@@ -5,11 +5,6 @@
     "category": "переход"
   },
   {
-    "text": "ru/signin/",
-    "type": "path",
-    "category": "переход"
-  },
-  {
     "text": "/cyfbrokkd/ru/signin/",
     "type": "path",
     "category": "фишинг"
@@ -66,6 +61,41 @@
   },
   {
     "text": "/tkf2/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "https://32.edehost.com/x1/a/",
+    "type": "url",
+    "category": "переход"
+  },
+  {
+    "text": "https://relvanoqis.site/",
+    "type": "url",
+    "category": "фишинг"
+  },
+  {
+    "text": "https://drenovaxil.site/",
+    "type": "url",
+    "category": "фишинг"
+  },
+  {
+    "text": "?clickid=",
+    "type": "path",
+    "category": "переход"
+  },
+  {
+    "text": "/tikf1/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/novtek/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/cyfbrokk1/ru/signin/",
     "type": "path",
     "category": "фишинг"
   }
