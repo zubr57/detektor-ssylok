@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 380px; margin: 0; font: 13px/1.4 system-ui, sans-serif; background: #fff; }
+  .header { padding: 10px 12px 6px; font-weight: 600; font-size: 15px; }
+  .tabs { display: flex; gap: 6px; padding: 0 12px; }
+  .tab { flex: 1; text-align: center; padding: 7px 4px; border-radius: 8px;
+         background: #f1f1f1; cursor: pointer; user-select: none; }
+  .tab.active { background: #ffe97d; font-weight: 600; }
+  .hint { padding: 8px 12px 0; color: #555; font-size: 12px; }
+  #input { display: block; width: calc(100% - 24px); margin: 8px 12px 8px;
+           padding: 8px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+  .btns { display: flex; gap: 6px; padding: 0 12px 10px; }
+  button { padding: 8px 14px; border: 0; border-radius: 8px; cursor: pointer; }
+  #add { background: #ffe97d; font-weight: 600; }
+  #del { background: #f1f1f1; }
+  .sec { padding: 4px 12px; font-weight: 600; }
+  #list { padding: 2px 12px 8px; max-height: 220px; overflow-y: auto; }
+  .item { display: flex; align-items: center; gap: 6px; padding: 5px 0;
+          border-bottom: 1px solid #f2f2f2; }
+  .badge { flex: none; font-size: 10px; padding: 2px 7px; border-radius: 9px; }
+  .b-path { background: #ffe97d; }
+  .b-site { background: #c9f3cf; }
+  .b-url  { background: #d6e6ff; }
+  .text { flex: 1; word-break: break-all; }
+  .x { background: none; color: #c33; font-size: 14px; padding: 0 4px; }
+  .empty { color: #999; padding: 6px 0; }
+  .footer { padding: 6px 12px 10px; font-size: 11px; color: #888; margin: 0;
+            border-top: 1px solid #f0f0f0; }
+</style>
+</head>
+<body>
+  <div class="header">Детектор ссылок</div>
+  <div class="tabs">
+    <div class="tab" id="tab-path">Шаблон пути</div>
+    <div class="tab" id="tab-site">Сайт / ссылка</div>
+  </div>
+  <div class="hint" id="hint"></div>
+  <input id="input" type="text" placeholder="/новый/путь/signin/">
+  <div class="btns">
+    <button id="add">Добавить</button>
+    <button id="del">Удалить введённый</button>
+  </div>
+  <div class="sec">База правил:</div>
+  <div id="list"></div>
+  <p class="footer">© 2026 Зубрилин Станислав · Детектор ссылок v2.0</p>
+  <script src="popup.js"></script>
+</body>
+</html>

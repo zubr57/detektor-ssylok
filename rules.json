@@ -1,0 +1,72 @@
+[
+  {
+    "text": "x1/a/",
+    "type": "path",
+    "category": "переход"
+  },
+  {
+    "text": "ru/signin/",
+    "type": "path",
+    "category": "переход"
+  },
+  {
+    "text": "/cyfbrokkd/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/novate1/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/sb6er/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/tkft1/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/tkinoffinvest/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/tknewr/ru/signin2/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/twbx2/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/yan_inv/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/yann/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/cyfbrokkt1/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  },
+  {
+    "text": "/olc/",
+    "type": "path",
+    "category": "переход"
+  },
+  {
+    "text": "/tkf2/ru/signin/",
+    "type": "path",
+    "category": "фишинг"
+  }
+]
