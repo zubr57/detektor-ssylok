@@ -106,3 +106,15 @@ migrateLegacy().then(async () => {
   setMode("path");
   render(await getRules());
 });
+
+// Настройки VirusTotal: галка и ключ
+(async () => {
+  const chk = document.getElementById("vtEnabled");
+  const key = document.getElementById("vtKey");
+  if (!chk || !key) return;
+  const { vtEnabled, vtKey } = await chrome.storage.local.get(["vtEnabled", "vtKey"]);
+  chk.checked = vtEnabled || false;
+  key.value = vtKey || "";
+  chk.addEventListener("change", () => chrome.storage.local.set({ vtEnabled: chk.checked }));
+  key.addEventListener("change", () => chrome.storage.local.set({ vtKey: key.value.trim() }));
+})();
