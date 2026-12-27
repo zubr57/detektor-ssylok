@@ -1,43 +1,25 @@
-{
-  "patterns": [
-    {
-      "type": "path",
-      "category": "фишинг",
-      "rules": [
-        "/cybbrokkt/ru/signin/",
-        "/cyfbrokk1/ru/signin/",
-        "/novatel/ru/signin/",
-        "/ru/signin/",
-        "/sb6er/ru/signin/",
-        "/sbe/ru/signin/",
-        "/tiktf1/ru/signin/",
-        "/tinkoffinvest/ru/signin/",
-        "/tkf2/ru/signin/",
-        "/tkinoffinvest/ru/signin/",
-        "/tknnew/ru/signin2/",
-        "/twbx2/ru/signin/",
-        "/vtb2/ru/signin/",
-        "/yan_inv/ru/signin/",
-        "/yann/ru/signin/"
-      ]
-    },
-    {
-      "type": "path",
-      "category": "переход",
-      "rules": [
-        "/olcl/",
-        "/ref913",
-        "/x1/a/"
-      ]
-    },
-    {
-      "type": "url",
-      "category": "переход",
-      "rules": [
-        "32.edehost.com/x1/a/",
-        "toprate.site/olcl",
-        "toprate.site/top/"
-      ]
-    }
-  ]
-}
+[
+    {"type": "path", "text": "/cybbrokkt/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/cyfbrokk1/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/novatel/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/sb6er/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/sbe/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/tiktf1/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/tinkoffinvest/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/tkf2/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/tkinoffinvest/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/tknnew/ru/signin2/", "category": "фишинг"},
+    {"type": "path", "text": "/twbx2/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/vtb2/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/yan_inv/ru/signin/", "category": "фишинг"},
+    {"type": "path", "text": "/yann/ru/signin/", "category": "фишинг"},
+    
+    {"type": "path", "text": "/olcl/", "category": "переход"},
+    {"type": "path", "text": "/ref913", "category": "переход"},
+    {"type": "path", "text": "/x1/a/", "category": "переход"},
+    
+    {"type": "url", "text": "32.edehost.com/x1/a/", "category": "переход"},
+    {"type": "url", "text": "toprate.site/olcl", "category": "переход"},
+   {"type": "url", "text": "toprate.site/top/", "category": "переход"}
+
