@@ -1,107 +1,43 @@
-[
-  {
-    "text": "x1/a/",
-    "type": "path",
-    "category": "переход"
-  },
-  {
-    "text": "/cyfbrokkd/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/novate1/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/sb6er/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/tkft1/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/tkinoffinvest/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/tknewr/ru/signin2/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/twbx2/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/yan_inv/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/yann/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/cyfbrokkt1/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/olc/",
-    "type": "path",
-    "category": "переход"
-  },
-  {
-    "text": "/tkf2/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "https://32.edehost.com/x1/a/",
-    "type": "url",
-    "category": "переход"
-  },
-  {
-    "text": "https://relvanoqis.site/",
-    "type": "url",
-    "category": "фишинг"
-  },
-  {
-    "text": "https://drenovaxil.site/",
-    "type": "url",
-    "category": "фишинг"
-  },
-  {
-    "text": "?clickid=",
-    "type": "path",
-    "category": "переход"
-  },
-  {
-    "text": "/tikf1/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/novtek/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/cyfbrokk1/ru/signin/",
-    "type": "path",
-    "category": "фишинг"
-  },
-  {
-    "text": "/x1/okay.php",
-    "type": "path",
-    "category": "переход"
-  }
-]
+{
+  "patterns": [
+    {
+      "type": "path",
+      "category": "фишинг",
+      "rules": [
+        "/cybbrokkt/ru/signin/",
+        "/cyfbrokk1/ru/signin/",
+        "/novatel/ru/signin/",
+        "/ru/signin/",
+        "/sb6er/ru/signin/",
+        "/sbe/ru/signin/",
+        "/tiktf1/ru/signin/",
+        "/tinkoffinvest/ru/signin/",
+        "/tkf2/ru/signin/",
+        "/tkinoffinvest/ru/signin/",
+        "/tknnew/ru/signin2/",
+        "/twbx2/ru/signin/",
+        "/vtb2/ru/signin/",
+        "/yan_inv/ru/signin/",
+        "/yann/ru/signin/"
+      ]
+    },
+    {
+      "type": "path",
+      "category": "переход",
+      "rules": [
+        "/olcl/",
+        "/ref913",
+        "/x1/a/"
+      ]
+    },
+    {
+      "type": "url",
+      "category": "переход",
+      "rules": [
+        "32.edehost.com/x1/a/",
+        "toprate.site/olcl",
+        "toprate.site/top/"
+      ]
+    }
+  ]
+}
